@@ -1,0 +1,12 @@
+[project]
+name = "livekit-voice-agent"
+version = "0.1.0"
+requires-python = "==3.13"
+dependencies = [
+    "livekit-agents[google]~=1.2",
+    "livekit-plugins-noise-cancellation~=0.2",
+    "python-dotenv>=1.2.1",
+    "paho-mqtt>=2.1.0",
+    "socksio",
+    "python-socks>=2.8.0",
+]
